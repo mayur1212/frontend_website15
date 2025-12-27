@@ -29,12 +29,12 @@ export default function FullPictureSection() {
   "
 >
   {[
-    "/icons/openai.png",
-    "/icons/perplexity.png",
-    "/icons/clouldai.png",
-    "/icons/icon1.png",
-    "/icons/icon2.png",
-    "/icons/vector.png",
+    "/icons/openai1.png",
+    "/icons/anthropic-1.png",
+    "/icons/perplexity-ai-icon.jpg",
+    "/icons/Gemini_SparkIcon.jpg",
+    "/icons/deepsek.png",
+    "/icons/grokai.png",
   ].map((src, i) => (
     <div
       key={i}

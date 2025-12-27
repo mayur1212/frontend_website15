@@ -3,7 +3,9 @@
 export default function WorkspaceFeature() {
   return (
     <section className="py-20">
-      <div className="mx-auto max-w-6xl px-6">
+      
+        <div className="mx-auto max-w-5xl px-6 lg:max-w-4xl">
+
 
         {/* Gradient Card */}
         <div className="relative overflow-hidden rounded-[28px] bg-gradient-to-br from-blue-400 via-indigo-400 to-purple-400 p-10 text-white shadow-xl">

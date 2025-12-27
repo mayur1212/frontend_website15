@@ -16,7 +16,7 @@ export default function DashboardShowcase() {
             src="/icons/banner1.png"
             alt="Dashboard preview"
             width={1800}
-            height={1100}
+            height={700}
             className="w-full rounded-[16px]"
             priority
           />

@@ -3,12 +3,12 @@
 import Image from "next/image";
 
 const FEATURES = [
-  { title: "Secure & Private", image: "/images/feature1.png" },
-  { title: "Multi-Model Access", image: "/images/feature2.png" },
-  { title: "Organization Management", image: "/images/feature3.png" },
-  { title: "Collaborative AI", image: "/images/feature4.png" },
-  { title: "Project-Based Chats", image: "/images/feature5.png" },
-  { title: "Token Control", image: "/images/feature6.png" },
+  { title: "Secure & Private", image: "/icons/Deepseek.png" },
+  { title: "Multi-Model Access", image: "/icons/Deepseek.png" },
+  { title: "Organization Management", image: "/icons/Deepseek.png" },
+  { title: "Collaborative AI", image: "/icons/Deepseek.png" },
+  { title: "Project-Based Chats", image: "/icons/Deepseek.png" },
+  { title: "Token Control", image: "/icons/Deepseek.png" },
 ];
 
 export default function FeatureSlider() {
